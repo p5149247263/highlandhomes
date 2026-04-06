@@ -1,0 +1,13 @@
+community_id,community_name,city,region,base_price_index,avg_school_rating,inventory_pressure,marketing_focus_score
+C001,Celina Ridge,Celina,North Dallas,1.03,9.1,0.52,0.5
+C002,Prosper Trails,Prosper,North Dallas,1.23,7.2,0.75,0.36
+C003,Plano Estates,Plano,North Dallas,1.16,7.1,0.34,0.74
+C004,Frisco Meadows,Frisco,North Dallas,1.11,7.1,0.56,0.59
+C005,McKinney Grove,McKinney,North Dallas,0.95,7.4,0.61,0.38
+C006,Allen Woods,Allen,North Dallas,0.95,8.1,0.23,0.62
+C007,Melissa Park,Melissa,North Dallas,0.92,7.8,0.63,0.32
+C008,Little Elm Shores,Little Elm,North Dallas,1.2,7.4,0.32,0.89
+C009,Aubrey Springs,Aubrey,North Dallas,1.11,8.4,0.25,0.47
+C010,Anna Fields,Anna,North Dallas,1.15,6.9,0.86,0.73
+C011,Denton Heights,Denton,North Dallas,0.91,7.4,0.88,0.5
+C012,Arlington Crest,Arlington,North Dallas,1.24,7.6,0.77,0.64

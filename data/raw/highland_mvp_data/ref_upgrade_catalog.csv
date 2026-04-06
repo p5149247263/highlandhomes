@@ -1,0 +1,26 @@
+upgrade_id,upgrade_category,upgrade_name,upgrade_cost,margin_pct
+U001,Kitchen,Quartz Premium,12017,0.24
+U002,Kitchen,Chef Appliances,12121,0.24
+U003,Kitchen,Extended Island,10989,0.35
+U004,Kitchen,Custom Cabinets,17512,0.35
+U005,Kitchen,Luxury Backsplash,12452,0.22
+U006,Kitchen,Pantry Pro,3893,0.42
+U007,Flooring,Hardwood Plus,15131,0.24
+U008,Flooring,Designer Tile,4827,0.41
+U009,Flooring,Carpet Comfort,17357,0.28
+U010,Flooring,LVP Elite,11373,0.19
+U011,Flooring,Stair Accent,11430,0.26
+U012,Bath,Spa Shower,16907,0.33
+U013,Bath,Soaking Tub,12694,0.34
+U014,Bath,Dual Vanity Plus,2506,0.31
+U015,Bath,Premium Fixtures,7976,0.29
+U016,Bath,Mirror & Storage,10674,0.31
+U017,Lighting,Chandelier Pack,8726,0.32
+U018,Lighting,Recessed Upgrade,6730,0.2
+U019,Lighting,Exterior Accent Lights,4948,0.27
+U020,Lighting,Dimmer Bundle,14745,0.24
+U021,SmartHome,Security Starter,1863,0.37
+U022,SmartHome,Whole Home WiFi,3198,0.29
+U023,SmartHome,Video Doorbell,9194,0.42
+U024,SmartHome,Smart Thermostat,4504,0.28
+U025,SmartHome,EV Ready Garage,15008,0.38

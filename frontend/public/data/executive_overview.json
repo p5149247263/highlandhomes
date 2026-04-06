@@ -1,0 +1,317 @@
+{
+  "kpis": {
+    "total_leads": 18000,
+    "predicted_high_intent_leads": 7266,
+    "average_conversion_score": 0.47382105711059497,
+    "predicted_upgrade_revenue_opportunity": 155944331.3659945,
+    "gold_dataset_freshness": "2026-04-06T08:33:45.513334"
+  },
+  "top_communities_by_forecast": [
+    {
+      "community_id": "C002",
+      "community_name": "Prosper Trails",
+      "city": "Prosper",
+      "region": "North Dallas",
+      "pred_forecast_sales": 33.399
+    },
+    {
+      "community_id": "C005",
+      "community_name": "McKinney Grove",
+      "city": "McKinney",
+      "region": "North Dallas",
+      "pred_forecast_sales": 32.299
+    },
+    {
+      "community_id": "C008",
+      "community_name": "Little Elm Shores",
+      "city": "Little Elm",
+      "region": "North Dallas",
+      "pred_forecast_sales": 32.156
+    },
+    {
+      "community_id": "C009",
+      "community_name": "Aubrey Springs",
+      "city": "Aubrey",
+      "region": "North Dallas",
+      "pred_forecast_sales": 30.027
+    },
+    {
+      "community_id": "C010",
+      "community_name": "Anna Fields",
+      "city": "Anna",
+      "region": "North Dallas",
+      "pred_forecast_sales": 29.872
+    }
+  ],
+  "lead_funnel_distribution": [
+    {
+      "status": "Qualified",
+      "count": 3970
+    },
+    {
+      "status": "Nurture",
+      "count": 3397
+    },
+    {
+      "status": "Touring",
+      "count": 3061
+    },
+    {
+      "status": "New",
+      "count": 2239
+    },
+    {
+      "status": "Designing",
+      "count": 1988
+    },
+    {
+      "status": "Lost",
+      "count": 1936
+    },
+    {
+      "status": "Contracted",
+      "count": 1409
+    }
+  ],
+  "monthly_trend": [
+    {
+      "month": "2024-01",
+      "leads": 646,
+      "actual_conversions": 335,
+      "avg_conversion_score": 0.5056,
+      "high_intent": 299
+    },
+    {
+      "month": "2024-02",
+      "leads": 667,
+      "actual_conversions": 325,
+      "avg_conversion_score": 0.4931,
+      "high_intent": 288
+    },
+    {
+      "month": "2024-03",
+      "leads": 686,
+      "actual_conversions": 322,
+      "avg_conversion_score": 0.4743,
+      "high_intent": 274
+    },
+    {
+      "month": "2024-04",
+      "leads": 670,
+      "actual_conversions": 290,
+      "avg_conversion_score": 0.4374,
+      "high_intent": 243
+    },
+    {
+      "month": "2024-05",
+      "leads": 719,
+      "actual_conversions": 344,
+      "avg_conversion_score": 0.4618,
+      "high_intent": 266
+    },
+    {
+      "month": "2024-06",
+      "leads": 682,
+      "actual_conversions": 337,
+      "avg_conversion_score": 0.4755,
+      "high_intent": 263
+    },
+    {
+      "month": "2024-07",
+      "leads": 678,
+      "actual_conversions": 329,
+      "avg_conversion_score": 0.4843,
+      "high_intent": 303
+    },
+    {
+      "month": "2024-08",
+      "leads": 679,
+      "actual_conversions": 297,
+      "avg_conversion_score": 0.4511,
+      "high_intent": 246
+    },
+    {
+      "month": "2024-09",
+      "leads": 653,
+      "actual_conversions": 298,
+      "avg_conversion_score": 0.4596,
+      "high_intent": 244
+    },
+    {
+      "month": "2024-10",
+      "leads": 687,
+      "actual_conversions": 319,
+      "avg_conversion_score": 0.4708,
+      "high_intent": 288
+    },
+    {
+      "month": "2024-11",
+      "leads": 637,
+      "actual_conversions": 312,
+      "avg_conversion_score": 0.4902,
+      "high_intent": 278
+    },
+    {
+      "month": "2024-12",
+      "leads": 660,
+      "actual_conversions": 311,
+      "avg_conversion_score": 0.4877,
+      "high_intent": 280
+    },
+    {
+      "month": "2025-01",
+      "leads": 665,
+      "actual_conversions": 313,
+      "avg_conversion_score": 0.4889,
+      "high_intent": 292
+    },
+    {
+      "month": "2025-02",
+      "leads": 596,
+      "actual_conversions": 288,
+      "avg_conversion_score": 0.4611,
+      "high_intent": 226
+    },
+    {
+      "month": "2025-03",
+      "leads": 669,
+      "actual_conversions": 304,
+      "avg_conversion_score": 0.4784,
+      "high_intent": 281
+    },
+    {
+      "month": "2025-04",
+      "leads": 638,
+      "actual_conversions": 294,
+      "avg_conversion_score": 0.467,
+      "high_intent": 249
+    },
+    {
+      "month": "2025-05",
+      "leads": 692,
+      "actual_conversions": 315,
+      "avg_conversion_score": 0.4753,
+      "high_intent": 283
+    },
+    {
+      "month": "2025-06",
+      "leads": 673,
+      "actual_conversions": 318,
+      "avg_conversion_score": 0.4747,
+      "high_intent": 273
+    },
+    {
+      "month": "2025-07",
+      "leads": 692,
+      "actual_conversions": 328,
+      "avg_conversion_score": 0.4656,
+      "high_intent": 278
+    },
+    {
+      "month": "2025-08",
+      "leads": 672,
+      "actual_conversions": 301,
+      "avg_conversion_score": 0.4493,
+      "high_intent": 248
+    },
+    {
+      "month": "2025-09",
+      "leads": 663,
+      "actual_conversions": 308,
+      "avg_conversion_score": 0.4605,
+      "high_intent": 258
+    },
+    {
+      "month": "2025-10",
+      "leads": 676,
+      "actual_conversions": 332,
+      "avg_conversion_score": 0.4844,
+      "high_intent": 257
+    },
+    {
+      "month": "2025-11",
+      "leads": 650,
+      "actual_conversions": 307,
+      "avg_conversion_score": 0.4694,
+      "high_intent": 270
+    },
+    {
+      "month": "2025-12",
+      "leads": 683,
+      "actual_conversions": 339,
+      "avg_conversion_score": 0.4882,
+      "high_intent": 271
+    },
+    {
+      "month": "2026-01",
+      "leads": 648,
+      "actual_conversions": 329,
+      "avg_conversion_score": 0.4929,
+      "high_intent": 274
+    },
+    {
+      "month": "2026-02",
+      "leads": 623,
+      "actual_conversions": 303,
+      "avg_conversion_score": 0.4836,
+      "high_intent": 258
+    },
+    {
+      "month": "2026-03",
+      "leads": 696,
+      "actual_conversions": 314,
+      "avg_conversion_score": 0.4649,
+      "high_intent": 276
+    }
+  ],
+  "lead_feature_importance": [
+    {
+      "feature": "num__total_upgrade_margin",
+      "importance": 0.455001
+    },
+    {
+      "feature": "num__conversion_probability_simulated",
+      "importance": 0.215433
+    },
+    {
+      "feature": "num__total_upgrades_bought",
+      "importance": 0.181684
+    },
+    {
+      "feature": "num__total_upgrade_revenue",
+      "importance": 0.097855
+    },
+    {
+      "feature": "num__avg_design_session_min",
+      "importance": 0.004466
+    },
+    {
+      "feature": "num__initial_contact_response_hours",
+      "importance": 0.003874
+    },
+    {
+      "feature": "num__distance_to_community_miles",
+      "importance": 0.003564
+    },
+    {
+      "feature": "num__total_quote_amount",
+      "importance": 0.003203
+    },
+    {
+      "feature": "num__web_events_90d",
+      "importance": 0.002009
+    },
+    {
+      "feature": "num__avg_session_sec",
+      "importance": 0.001957
+    },
+    {
+      "feature": "cat__credit_band_Fair",
+      "importance": 0.001711
+    },
+    {
+      "feature": "cat__digital_engagement_persona_Low",
+      "importance": 0.00168
+    }
+  ]
+}

@@ -1,0 +1,192 @@
+{
+  "score_distribution": [
+    {
+      "bucket": "(-0.001, 0.2]",
+      "count": 5477
+    },
+    {
+      "bucket": "(0.2, 0.4]",
+      "count": 1261
+    },
+    {
+      "bucket": "(0.4, 0.6]",
+      "count": 3016
+    },
+    {
+      "bucket": "(0.6, 0.8]",
+      "count": 5254
+    },
+    {
+      "bucket": "(0.8, 1.0]",
+      "count": 2992
+    }
+  ],
+  "by_community": [
+    {
+      "community_id": "C008",
+      "leads": 1487,
+      "avg_score": 0.5048,
+      "high_intent": 678,
+      "converted": 737,
+      "community_name": "Little Elm Shores",
+      "city": "Little Elm"
+    },
+    {
+      "community_id": "C003",
+      "leads": 1559,
+      "avg_score": 0.4915,
+      "high_intent": 669,
+      "converted": 766,
+      "community_name": "Plano Estates",
+      "city": "Plano"
+    },
+    {
+      "community_id": "C002",
+      "leads": 1528,
+      "avg_score": 0.4889,
+      "high_intent": 636,
+      "converted": 754,
+      "community_name": "Prosper Trails",
+      "city": "Prosper"
+    },
+    {
+      "community_id": "C009",
+      "leads": 1542,
+      "avg_score": 0.4842,
+      "high_intent": 647,
+      "converted": 739,
+      "community_name": "Aubrey Springs",
+      "city": "Aubrey"
+    },
+    {
+      "community_id": "C006",
+      "leads": 1459,
+      "avg_score": 0.4751,
+      "high_intent": 631,
+      "converted": 679,
+      "community_name": "Allen Woods",
+      "city": "Allen"
+    },
+    {
+      "community_id": "C004",
+      "leads": 1571,
+      "avg_score": 0.4732,
+      "high_intent": 641,
+      "converted": 744,
+      "community_name": "Frisco Meadows",
+      "city": "Frisco"
+    },
+    {
+      "community_id": "C005",
+      "leads": 1480,
+      "avg_score": 0.4677,
+      "high_intent": 559,
+      "converted": 697,
+      "community_name": "McKinney Grove",
+      "city": "McKinney"
+    },
+    {
+      "community_id": "C001",
+      "leads": 1486,
+      "avg_score": 0.4677,
+      "high_intent": 580,
+      "converted": 684,
+      "community_name": "Celina Ridge",
+      "city": "Celina"
+    },
+    {
+      "community_id": "C007",
+      "leads": 1503,
+      "avg_score": 0.461,
+      "high_intent": 577,
+      "converted": 709,
+      "community_name": "Melissa Park",
+      "city": "Melissa"
+    },
+    {
+      "community_id": "C012",
+      "leads": 1436,
+      "avg_score": 0.4609,
+      "high_intent": 560,
+      "converted": 673,
+      "community_name": "Arlington Crest",
+      "city": "Arlington"
+    },
+    {
+      "community_id": "C010",
+      "leads": 1488,
+      "avg_score": 0.4605,
+      "high_intent": 578,
+      "converted": 683,
+      "community_name": "Anna Fields",
+      "city": "Anna"
+    },
+    {
+      "community_id": "C011",
+      "leads": 1461,
+      "avg_score": 0.4478,
+      "high_intent": 510,
+      "converted": 647,
+      "community_name": "Denton Heights",
+      "city": "Denton"
+    }
+  ],
+  "top_features": [
+    {
+      "feature": "num__total_upgrade_margin",
+      "importance": 0.455001
+    },
+    {
+      "feature": "num__conversion_probability_simulated",
+      "importance": 0.215433
+    },
+    {
+      "feature": "num__total_upgrades_bought",
+      "importance": 0.181684
+    },
+    {
+      "feature": "num__total_upgrade_revenue",
+      "importance": 0.097855
+    },
+    {
+      "feature": "num__avg_design_session_min",
+      "importance": 0.004466
+    },
+    {
+      "feature": "num__initial_contact_response_hours",
+      "importance": 0.003874
+    },
+    {
+      "feature": "num__distance_to_community_miles",
+      "importance": 0.003564
+    },
+    {
+      "feature": "num__total_quote_amount",
+      "importance": 0.003203
+    },
+    {
+      "feature": "num__web_events_90d",
+      "importance": 0.002009
+    },
+    {
+      "feature": "num__avg_session_sec",
+      "importance": 0.001957
+    },
+    {
+      "feature": "cat__credit_band_Fair",
+      "importance": 0.001711
+    },
+    {
+      "feature": "cat__digital_engagement_persona_Low",
+      "importance": 0.00168
+    }
+  ],
+  "metrics": {
+    "best_model": "gradient_boosting",
+    "roc_auc": 0.8573352926390448,
+    "accuracy": 0.7755555555555556,
+    "precision": 0.7189030362389814,
+    "recall": 0.8625146886016452,
+    "f1": 0.7841880341880342
+  }
+}

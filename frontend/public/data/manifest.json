@@ -1,0 +1,15 @@
+{
+  "models_dir": "/Users/ra20508781/Documents/highland-ml-mvp/models",
+  "predictions_dir": "/Users/ra20508781/Documents/highland-ml-mvp/outputs/predictions",
+  "frontend_payload_dir": "/Users/ra20508781/Documents/highland-ml-mvp/outputs/frontend",
+  "frontend_public_dir": "/Users/ra20508781/Documents/highland-ml-mvp/frontend/public/data",
+  "files": [
+    "executive_overview.json",
+    "lead_conversion.json",
+    "manifest.json",
+    "model_metrics.json",
+    "pipeline_overview.json",
+    "sales_forecast.json",
+    "upgrade_propensity.json"
+  ]
+}

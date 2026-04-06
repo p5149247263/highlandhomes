@@ -1,0 +1,722 @@
+{
+  "overall_category_propensity": [
+    {
+      "category": "kitchen",
+      "avg_propensity": 0.26829194977275583
+    },
+    {
+      "category": "flooring",
+      "avg_propensity": 0.24338917198841326
+    },
+    {
+      "category": "bath",
+      "avg_propensity": 0.2422393693814789
+    },
+    {
+      "category": "lighting",
+      "avg_propensity": 0.2110137100752214
+    },
+    {
+      "category": "smart_home",
+      "avg_propensity": 0.24573061997152915
+    }
+  ],
+  "heatmap": [
+    {
+      "buyer_type": "First-time",
+      "category": "kitchen",
+      "avg_propensity": 0.25947682416370893
+    },
+    {
+      "buyer_type": "Investor",
+      "category": "kitchen",
+      "avg_propensity": 0.2801581418789213
+    },
+    {
+      "buyer_type": "Luxury",
+      "category": "kitchen",
+      "avg_propensity": 0.2679215661883628
+    },
+    {
+      "buyer_type": "Move-up",
+      "category": "kitchen",
+      "avg_propensity": 0.27363563243567357
+    },
+    {
+      "buyer_type": "First-time",
+      "category": "flooring",
+      "avg_propensity": 0.23134757597946262
+    },
+    {
+      "buyer_type": "Investor",
+      "category": "flooring",
+      "avg_propensity": 0.2538709309205147
+    },
+    {
+      "buyer_type": "Luxury",
+      "category": "flooring",
+      "avg_propensity": 0.23917456456597716
+    },
+    {
+      "buyer_type": "Move-up",
+      "category": "flooring",
+      "avg_propensity": 0.25467826565934915
+    },
+    {
+      "buyer_type": "First-time",
+      "category": "bath",
+      "avg_propensity": 0.23889274878663144
+    },
+    {
+      "buyer_type": "Investor",
+      "category": "bath",
+      "avg_propensity": 0.24580162855572382
+    },
+    {
+      "buyer_type": "Luxury",
+      "category": "bath",
+      "avg_propensity": 0.24683446754772312
+    },
+    {
+      "buyer_type": "Move-up",
+      "category": "bath",
+      "avg_propensity": 0.24218455172487466
+    },
+    {
+      "buyer_type": "First-time",
+      "category": "lighting",
+      "avg_propensity": 0.21237028990059553
+    },
+    {
+      "buyer_type": "Investor",
+      "category": "lighting",
+      "avg_propensity": 0.21005589440939887
+    },
+    {
+      "buyer_type": "Luxury",
+      "category": "lighting",
+      "avg_propensity": 0.20416766295229224
+    },
+    {
+      "buyer_type": "Move-up",
+      "category": "lighting",
+      "avg_propensity": 0.21341287064537398
+    },
+    {
+      "buyer_type": "First-time",
+      "category": "smart_home",
+      "avg_propensity": 0.23478171414036114
+    },
+    {
+      "buyer_type": "Investor",
+      "category": "smart_home",
+      "avg_propensity": 0.2592679789864807
+    },
+    {
+      "buyer_type": "Luxury",
+      "category": "smart_home",
+      "avg_propensity": 0.251149902171224
+    },
+    {
+      "buyer_type": "Move-up",
+      "category": "smart_home",
+      "avg_propensity": 0.24979236615900763
+    }
+  ],
+  "top_expected_revenue_customers": [
+    {
+      "customer_id": "CU010582",
+      "buyer_type": "First-time",
+      "household_income_band": "160-220k",
+      "preferred_channel": "Referral",
+      "propensity_kitchen": 1.0,
+      "propensity_flooring": 1.0,
+      "propensity_bath": 1.0,
+      "propensity_lighting": 1.0,
+      "propensity_smarthome": 1.0,
+      "expected_upgrade_revenue": 52199.0
+    },
+    {
+      "customer_id": "CU007033",
+      "buyer_type": "First-time",
+      "household_income_band": "220k+",
+      "preferred_channel": "Referral",
+      "propensity_kitchen": 1.0,
+      "propensity_flooring": 1.0,
+      "propensity_bath": 1.0,
+      "propensity_lighting": 1.0,
+      "propensity_smarthome": 1.0,
+      "expected_upgrade_revenue": 52198.32
+    },
+    {
+      "customer_id": "CU003060",
+      "buyer_type": "First-time",
+      "household_income_band": "120-160k",
+      "preferred_channel": "Walk-in",
+      "propensity_kitchen": 1.0,
+      "propensity_flooring": 1.0,
+      "propensity_bath": 1.0,
+      "propensity_lighting": 1.0,
+      "propensity_smarthome": 1.0,
+      "expected_upgrade_revenue": 52197.58
+    },
+    {
+      "customer_id": "CU006406",
+      "buyer_type": "First-time",
+      "household_income_band": "220k+",
+      "preferred_channel": "Email",
+      "propensity_kitchen": 1.0,
+      "propensity_flooring": 1.0,
+      "propensity_bath": 1.0,
+      "propensity_lighting": 1.0,
+      "propensity_smarthome": 1.0,
+      "expected_upgrade_revenue": 52197.41
+    },
+    {
+      "customer_id": "CU010827",
+      "buyer_type": "Luxury",
+      "household_income_band": "120-160k",
+      "preferred_channel": "Realtor",
+      "propensity_kitchen": 1.0,
+      "propensity_flooring": 1.0,
+      "propensity_bath": 1.0,
+      "propensity_lighting": 1.0,
+      "propensity_smarthome": 1.0,
+      "expected_upgrade_revenue": 52196.71
+    },
+    {
+      "customer_id": "CU003414",
+      "buyer_type": "First-time",
+      "household_income_band": "80-120k",
+      "preferred_channel": "Referral",
+      "propensity_kitchen": 1.0,
+      "propensity_flooring": 1.0,
+      "propensity_bath": 1.0,
+      "propensity_lighting": 1.0,
+      "propensity_smarthome": 1.0,
+      "expected_upgrade_revenue": 52195.77
+    },
+    {
+      "customer_id": "CU003668",
+      "buyer_type": "First-time",
+      "household_income_band": "120-160k",
+      "preferred_channel": "Referral",
+      "propensity_kitchen": 1.0,
+      "propensity_flooring": 1.0,
+      "propensity_bath": 1.0,
+      "propensity_lighting": 1.0,
+      "propensity_smarthome": 1.0,
+      "expected_upgrade_revenue": 52193.26
+    },
+    {
+      "customer_id": "CU008915",
+      "buyer_type": "Luxury",
+      "household_income_band": "80-120k",
+      "preferred_channel": "Social",
+      "propensity_kitchen": 1.0,
+      "propensity_flooring": 1.0,
+      "propensity_bath": 1.0,
+      "propensity_lighting": 1.0,
+      "propensity_smarthome": 1.0,
+      "expected_upgrade_revenue": 52192.28
+    },
+    {
+      "customer_id": "CU000714",
+      "buyer_type": "Investor",
+      "household_income_band": "80-120k",
+      "preferred_channel": "Organic Search",
+      "propensity_kitchen": 1.0,
+      "propensity_flooring": 1.0,
+      "propensity_bath": 1.0,
+      "propensity_lighting": 1.0,
+      "propensity_smarthome": 1.0,
+      "expected_upgrade_revenue": 52191.84
+    },
+    {
+      "customer_id": "CU011017",
+      "buyer_type": "Investor",
+      "household_income_band": "220k+",
+      "preferred_channel": "Organic Search",
+      "propensity_kitchen": 1.0,
+      "propensity_flooring": 1.0,
+      "propensity_bath": 1.0,
+      "propensity_lighting": 1.0,
+      "propensity_smarthome": 1.0,
+      "expected_upgrade_revenue": 52190.49
+    },
+    {
+      "customer_id": "CU002128",
+      "buyer_type": "Luxury",
+      "household_income_band": "80-120k",
+      "preferred_channel": "Organic Search",
+      "propensity_kitchen": 1.0,
+      "propensity_flooring": 1.0,
+      "propensity_bath": 1.0,
+      "propensity_lighting": 1.0,
+      "propensity_smarthome": 1.0,
+      "expected_upgrade_revenue": 52190.43
+    },
+    {
+      "customer_id": "CU003994",
+      "buyer_type": "First-time",
+      "household_income_band": "220k+",
+      "preferred_channel": "Realtor",
+      "propensity_kitchen": 1.0,
+      "propensity_flooring": 1.0,
+      "propensity_bath": 1.0,
+      "propensity_lighting": 1.0,
+      "propensity_smarthome": 1.0,
+      "expected_upgrade_revenue": 52190.42
+    },
+    {
+      "customer_id": "CU009799",
+      "buyer_type": "Investor",
+      "household_income_band": "120-160k",
+      "preferred_channel": "Paid Search",
+      "propensity_kitchen": 1.0,
+      "propensity_flooring": 1.0,
+      "propensity_bath": 1.0,
+      "propensity_lighting": 1.0,
+      "propensity_smarthome": 1.0,
+      "expected_upgrade_revenue": 52190.31
+    },
+    {
+      "customer_id": "CU004304",
+      "buyer_type": "Investor",
+      "household_income_band": "80-120k",
+      "preferred_channel": "Social",
+      "propensity_kitchen": 1.0,
+      "propensity_flooring": 1.0,
+      "propensity_bath": 1.0,
+      "propensity_lighting": 1.0,
+      "propensity_smarthome": 1.0,
+      "expected_upgrade_revenue": 52190.09
+    },
+    {
+      "customer_id": "CU001837",
+      "buyer_type": "First-time",
+      "household_income_band": "120-160k",
+      "preferred_channel": "Organic Search",
+      "propensity_kitchen": 1.0,
+      "propensity_flooring": 1.0,
+      "propensity_bath": 1.0,
+      "propensity_lighting": 1.0,
+      "propensity_smarthome": 1.0,
+      "expected_upgrade_revenue": 52189.6
+    },
+    {
+      "customer_id": "CU008459",
+      "buyer_type": "Move-up",
+      "household_income_band": "160-220k",
+      "preferred_channel": "Walk-in",
+      "propensity_kitchen": 1.0,
+      "propensity_flooring": 1.0,
+      "propensity_bath": 1.0,
+      "propensity_lighting": 1.0,
+      "propensity_smarthome": 1.0,
+      "expected_upgrade_revenue": 52189.34
+    },
+    {
+      "customer_id": "CU005636",
+      "buyer_type": "Luxury",
+      "household_income_band": "220k+",
+      "preferred_channel": "Referral",
+      "propensity_kitchen": 1.0,
+      "propensity_flooring": 1.0,
+      "propensity_bath": 1.0,
+      "propensity_lighting": 1.0,
+      "propensity_smarthome": 1.0,
+      "expected_upgrade_revenue": 52189.07
+    },
+    {
+      "customer_id": "CU001769",
+      "buyer_type": "Move-up",
+      "household_income_band": "220k+",
+      "preferred_channel": "Walk-in",
+      "propensity_kitchen": 1.0,
+      "propensity_flooring": 1.0,
+      "propensity_bath": 1.0,
+      "propensity_lighting": 1.0,
+      "propensity_smarthome": 1.0,
+      "expected_upgrade_revenue": 52188.53
+    },
+    {
+      "customer_id": "CU009767",
+      "buyer_type": "Move-up",
+      "household_income_band": "160-220k",
+      "preferred_channel": "Email",
+      "propensity_kitchen": 1.0,
+      "propensity_flooring": 1.0,
+      "propensity_bath": 1.0,
+      "propensity_lighting": 1.0,
+      "propensity_smarthome": 1.0,
+      "expected_upgrade_revenue": 52187.56
+    },
+    {
+      "customer_id": "CU011359",
+      "buyer_type": "First-time",
+      "household_income_band": "120-160k",
+      "preferred_channel": "Social",
+      "propensity_kitchen": 1.0,
+      "propensity_flooring": 1.0,
+      "propensity_bath": 1.0,
+      "propensity_lighting": 1.0,
+      "propensity_smarthome": 1.0,
+      "expected_upgrade_revenue": 52187.51
+    },
+    {
+      "customer_id": "CU007983",
+      "buyer_type": "First-time",
+      "household_income_band": "120-160k",
+      "preferred_channel": "Social",
+      "propensity_kitchen": 1.0,
+      "propensity_flooring": 1.0,
+      "propensity_bath": 1.0,
+      "propensity_lighting": 1.0,
+      "propensity_smarthome": 1.0,
+      "expected_upgrade_revenue": 52186.87
+    },
+    {
+      "customer_id": "CU010726",
+      "buyer_type": "First-time",
+      "household_income_band": "160-220k",
+      "preferred_channel": "Referral",
+      "propensity_kitchen": 1.0,
+      "propensity_flooring": 1.0,
+      "propensity_bath": 1.0,
+      "propensity_lighting": 1.0,
+      "propensity_smarthome": 1.0,
+      "expected_upgrade_revenue": 52186.25
+    },
+    {
+      "customer_id": "CU010307",
+      "buyer_type": "Move-up",
+      "household_income_band": "80-120k",
+      "preferred_channel": "Email",
+      "propensity_kitchen": 1.0,
+      "propensity_flooring": 1.0,
+      "propensity_bath": 1.0,
+      "propensity_lighting": 1.0,
+      "propensity_smarthome": 1.0,
+      "expected_upgrade_revenue": 52185.79
+    },
+    {
+      "customer_id": "CU006482",
+      "buyer_type": "Move-up",
+      "household_income_band": "160-220k",
+      "preferred_channel": "Realtor",
+      "propensity_kitchen": 1.0,
+      "propensity_flooring": 1.0,
+      "propensity_bath": 1.0,
+      "propensity_lighting": 1.0,
+      "propensity_smarthome": 1.0,
+      "expected_upgrade_revenue": 52184.15
+    },
+    {
+      "customer_id": "CU004413",
+      "buyer_type": "First-time",
+      "household_income_band": "220k+",
+      "preferred_channel": "Walk-in",
+      "propensity_kitchen": 1.0,
+      "propensity_flooring": 1.0,
+      "propensity_bath": 1.0,
+      "propensity_lighting": 1.0,
+      "propensity_smarthome": 1.0,
+      "expected_upgrade_revenue": 52183.72
+    }
+  ],
+  "metrics": {
+    "bought_kitchen": {
+      "best_model": "logistic_regression",
+      "roc_auc": 1.0,
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "bought_flooring": {
+      "best_model": "logistic_regression",
+      "roc_auc": 1.0,
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "bought_bath": {
+      "best_model": "logistic_regression",
+      "roc_auc": 1.0,
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "bought_lighting": {
+      "best_model": "logistic_regression",
+      "roc_auc": 1.0,
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "bought_smarthome": {
+      "best_model": "logistic_regression",
+      "roc_auc": 1.0,
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    }
+  },
+  "top_features": {
+    "bought_kitchen": [
+      {
+        "feature": "num__Kitchen",
+        "importance": 8.045649
+      },
+      {
+        "feature": "num__total_upgrades_bought",
+        "importance": 1.839866
+      },
+      {
+        "feature": "num__Flooring",
+        "importance": 0.851496
+      },
+      {
+        "feature": "num__Bath",
+        "importance": 0.828219
+      },
+      {
+        "feature": "num__total_upgrade_revenue",
+        "importance": 0.796567
+      },
+      {
+        "feature": "num__SmartHome",
+        "importance": 0.700488
+      },
+      {
+        "feature": "num__Lighting",
+        "importance": 0.61669
+      },
+      {
+        "feature": "num__total_upgrade_margin",
+        "importance": 0.567973
+      },
+      {
+        "feature": "cat__digital_engagement_persona_Medium",
+        "importance": 0.317087
+      },
+      {
+        "feature": "cat__digital_engagement_persona_Low",
+        "importance": 0.312868
+      },
+      {
+        "feature": "cat__household_income_band_80-120k",
+        "importance": 0.275746
+      },
+      {
+        "feature": "cat__digital_engagement_persona_High",
+        "importance": 0.264734
+      }
+    ],
+    "bought_flooring": [
+      {
+        "feature": "num__Flooring",
+        "importance": 7.700501
+      },
+      {
+        "feature": "num__total_upgrades_bought",
+        "importance": 1.602526
+      },
+      {
+        "feature": "num__total_upgrade_revenue",
+        "importance": 0.853552
+      },
+      {
+        "feature": "num__Kitchen",
+        "importance": 0.79186
+      },
+      {
+        "feature": "num__Bath",
+        "importance": 0.725968
+      },
+      {
+        "feature": "num__SmartHome",
+        "importance": 0.597845
+      },
+      {
+        "feature": "num__Lighting",
+        "importance": 0.550664
+      },
+      {
+        "feature": "cat__digital_engagement_persona_Low",
+        "importance": 0.435975
+      },
+      {
+        "feature": "cat__digital_engagement_persona_Medium",
+        "importance": 0.375501
+      },
+      {
+        "feature": "cat__digital_engagement_persona_High",
+        "importance": 0.366916
+      },
+      {
+        "feature": "cat__household_income_band_80-120k",
+        "importance": 0.361307
+      },
+      {
+        "feature": "cat__credit_band_Fair",
+        "importance": 0.347498
+      }
+    ],
+    "bought_bath": [
+      {
+        "feature": "num__Bath",
+        "importance": 7.740799
+      },
+      {
+        "feature": "num__total_upgrades_bought",
+        "importance": 1.61669
+      },
+      {
+        "feature": "num__Kitchen",
+        "importance": 0.794955
+      },
+      {
+        "feature": "num__Flooring",
+        "importance": 0.710745
+      },
+      {
+        "feature": "num__total_upgrade_margin",
+        "importance": 0.632399
+      },
+      {
+        "feature": "num__SmartHome",
+        "importance": 0.60174
+      },
+      {
+        "feature": "num__total_upgrade_revenue",
+        "importance": 0.587447
+      },
+      {
+        "feature": "num__Lighting",
+        "importance": 0.530423
+      },
+      {
+        "feature": "cat__digital_engagement_persona_Low",
+        "importance": 0.41634
+      },
+      {
+        "feature": "cat__digital_engagement_persona_Medium",
+        "importance": 0.386139
+      },
+      {
+        "feature": "cat__credit_band_Good",
+        "importance": 0.332665
+      },
+      {
+        "feature": "cat__digital_engagement_persona_High",
+        "importance": 0.330469
+      }
+    ],
+    "bought_lighting": [
+      {
+        "feature": "num__Lighting",
+        "importance": 7.071606
+      },
+      {
+        "feature": "num__total_upgrades_bought",
+        "importance": 1.313918
+      },
+      {
+        "feature": "cat__digital_engagement_persona_Medium",
+        "importance": 0.563793
+      },
+      {
+        "feature": "num__Kitchen",
+        "importance": 0.527409
+      },
+      {
+        "feature": "cat__digital_engagement_persona_Low",
+        "importance": 0.523343
+      },
+      {
+        "feature": "num__total_upgrade_revenue",
+        "importance": 0.496745
+      },
+      {
+        "feature": "num__Flooring",
+        "importance": 0.475741
+      },
+      {
+        "feature": "num__Bath",
+        "importance": 0.444107
+      },
+      {
+        "feature": "cat__household_income_band_80-120k",
+        "importance": 0.438218
+      },
+      {
+        "feature": "num__SmartHome",
+        "importance": 0.42658
+      },
+      {
+        "feature": "cat__household_income_band_120-160k",
+        "importance": 0.425127
+      },
+      {
+        "feature": "cat__buyer_type_Move-up",
+        "importance": 0.423948
+      }
+    ],
+    "bought_smarthome": [
+      {
+        "feature": "num__SmartHome",
+        "importance": 7.813255
+      },
+      {
+        "feature": "num__total_upgrades_bought",
+        "importance": 1.759933
+      },
+      {
+        "feature": "num__Kitchen",
+        "importance": 0.682237
+      },
+      {
+        "feature": "num__Flooring",
+        "importance": 0.621353
+      },
+      {
+        "feature": "num__Bath",
+        "importance": 0.595167
+      },
+      {
+        "feature": "num__total_upgrade_margin",
+        "importance": 0.490832
+      },
+      {
+        "feature": "num__Lighting",
+        "importance": 0.465405
+      },
+      {
+        "feature": "cat__digital_engagement_persona_Medium",
+        "importance": 0.42015
+      },
+      {
+        "feature": "cat__digital_engagement_persona_Low",
+        "importance": 0.393765
+      },
+      {
+        "feature": "cat__household_income_band_80-120k",
+        "importance": 0.3481
+      },
+      {
+        "feature": "cat__buyer_type_First-time",
+        "importance": 0.334177
+      },
+      {
+        "feature": "cat__credit_band_Good",
+        "importance": 0.330606
+      }
+    ]
+  }
+}

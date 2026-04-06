@@ -1,0 +1,32 @@
+{
+  "project_name": "Highland Homes Synthetic ML MVP",
+  "primary_use_cases": [
+    "Lead conversion prediction",
+    "Upgrade propensity prediction",
+    "Sales forecast dashboard"
+  ],
+  "recommended_models": {
+    "lead_conversion": [
+      "Logistic Regression baseline",
+      "XGBoost",
+      "LightGBM"
+    ],
+    "upgrade_propensity": [
+      "Binary classification per category",
+      "XGBoost",
+      "RandomForest baseline"
+    ],
+    "sales_forecast": [
+      "Prophet or XGBoost regressor",
+      "SARIMAX baseline"
+    ]
+  },
+  "recommended_visualizations": [
+    "Lead funnel by community",
+    "Predicted conversion distribution",
+    "Top drivers / feature importance",
+    "Upgrade category propensity heatmap",
+    "Community-level forecast trend",
+    "Executive KPI cards"
+  ]
+}

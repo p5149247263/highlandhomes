@@ -1,0 +1,13 @@
+lead_month,community_id,leads,conversions,conversion_rate,base_price_index,inventory_pressure,forecast_next_month_sales_proxy,pred_forecast_sales,community_name,city,region
+2026-04-01,C002,68,31,0.456,1.23,0.75,35.0,33.399458452129984,Prosper Trails,Prosper,North Dallas
+2026-04-01,C005,63,31,0.492,0.95,0.61,32.0,32.29930392386938,McKinney Grove,McKinney,North Dallas
+2026-04-01,C008,63,30,0.476,1.2,0.32,30.0,32.156190699413735,Little Elm Shores,Little Elm,North Dallas
+2026-04-01,C009,59,28,0.475,1.11,0.25,29.0,30.026992026295044,Aubrey Springs,Aubrey,North Dallas
+2026-04-01,C010,60,28,0.467,1.15,0.86,31.0,29.871772047460166,Anna Fields,Anna,North Dallas
+2026-04-01,C004,65,29,0.446,1.11,0.56,29.0,28.577860358216764,Frisco Meadows,Frisco,North Dallas
+2026-04-01,C006,49,26,0.531,0.95,0.23,27.0,26.85633964891623,Allen Woods,Allen,North Dallas
+2026-04-01,C007,59,27,0.458,0.92,0.63,25.0,26.57957975774013,Melissa Park,Melissa,North Dallas
+2026-04-01,C003,54,25,0.463,1.16,0.34,25.0,26.47761607020936,Plano Estates,Plano,North Dallas
+2026-04-01,C012,55,25,0.455,1.24,0.77,24.0,25.605215198288644,Arlington Crest,Arlington,North Dallas
+2026-04-01,C011,55,19,0.345,0.91,0.88,21.0,17.471558820967637,Denton Heights,Denton,North Dallas
+2026-04-01,C001,46,15,0.326,1.03,0.52,14.0,14.63318810359708,Celina Ridge,Celina,North Dallas

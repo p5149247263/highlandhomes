@@ -1,0 +1,65 @@
+{
+  "generated_at_utc": "2026-04-06T15:20:47.503215+00:00",
+  "lead_conversion": {
+    "best_model": "gradient_boosting",
+    "roc_auc": 0.8573352926390448,
+    "accuracy": 0.7755555555555556,
+    "precision": 0.7189030362389814,
+    "recall": 0.8625146886016452,
+    "f1": 0.7841880341880342
+  },
+  "upgrade_propensity": {
+    "bought_kitchen": {
+      "best_model": "logistic_regression",
+      "roc_auc": 1.0,
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "bought_flooring": {
+      "best_model": "logistic_regression",
+      "roc_auc": 1.0,
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "bought_bath": {
+      "best_model": "logistic_regression",
+      "roc_auc": 1.0,
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "bought_lighting": {
+      "best_model": "logistic_regression",
+      "roc_auc": 1.0,
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "bought_smarthome": {
+      "best_model": "logistic_regression",
+      "roc_auc": 1.0,
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    }
+  },
+  "sales_forecast": {
+    "best_model": "gradient_boosting_regressor",
+    "rmse": 3.2424396564270817,
+    "mae": 2.548628619575086,
+    "r2": 0.735952194332929
+  },
+  "dataset_sizes": {
+    "lead_rows": 18000,
+    "upgrade_rows": 12000,
+    "forecast_rows": 324,
+    "customer_360_rows": 12000
+  }
+}
