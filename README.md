@@ -197,3 +197,4 @@ Note: Streamlit app is deployed separately from Vercel.
 - All paths are local-file based (no cloud DB dependency).
 - XGBoost is optional at runtime; code gracefully falls back if unavailable.
 - The app wording and visuals are tuned for business-facing demos, not academic notebooks.
+- Streamlit Cloud uses `runtime.txt` to pin Python to 3.12 for dependency compatibility.
